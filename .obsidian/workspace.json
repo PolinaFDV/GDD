@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01 - Game Overview/Концепция игры.md",
+                "file": "03 - World & Story/Усадьба Деда Мороза.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Концепция игры"
+              "title": "Усадьба Деда Мороза"
             }
           }
         ],
@@ -211,9 +211,11 @@
   },
   "active": "8631cdf7518e39fc",
   "lastOpenFiles": [
+    "03 - World & Story/Общий образ мира.md",
+    "03 - World & Story/Усадьба Деда Мороза.md",
+    "01 - Game Overview/Концепция игры.md",
     "02 - Gameplay/Игровой цикл.md",
     "00 - GDD.md",
-    "01 - Game Overview/Концепция игры.md",
     "02 - Gameplay/Механика - Полёт на санях.md",
     "02 - Gameplay/Итоги игрового дня.md",
     "02 - Gameplay/Механика - Коллекционные предметы.md",
@@ -230,7 +232,7 @@
     "Audio",
     "Interface & Visuals",
     "Characters & Objects",
-    "World & Story",
+    "03 - World & Story",
     "02 - Gameplay",
     "01 - Game Overview"
   ]
