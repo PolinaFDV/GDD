@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10 - Ideas & Notes/Идеи и заметки.md",
+                "file": "00 - GDD.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Идеи и заметки"
+              "title": "00 - GDD"
             }
           }
         ],
@@ -211,8 +211,8 @@
   },
   "active": "8631cdf7518e39fc",
   "lastOpenFiles": [
-    "промпт.md",
     "10 - Ideas & Notes/Идеи и заметки.md",
+    "промпт.md",
     "09 - References/Референсы.md",
     "08 - Production/План разработки.md",
     "References 1",
