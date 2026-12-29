@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "03 - World & Story/Усадьба Деда Мороза.md",
+                "file": "10 - Ideas & Notes/Идеи и заметки.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Усадьба Деда Мороза"
+              "title": "Идеи и заметки"
             }
           }
         ],
@@ -211,11 +211,25 @@
   },
   "active": "8631cdf7518e39fc",
   "lastOpenFiles": [
-    "03 - World & Story/Общий образ мира.md",
+    "промпт.md",
+    "10 - Ideas & Notes/Идеи и заметки.md",
+    "09 - References/Референсы.md",
+    "08 - Production/План разработки.md",
+    "References 1",
+    "07 - Technical Design/Управление и взаимодействие.md",
+    "07 - Technical Design/Технический обзор.md",
+    "06 - Audio/Звуковое оформление.md",
+    "05 - Interface & Visuals/Пользовательский интерфейс.md",
+    "05 - Interface & Visuals/Визуальный стиль.md",
+    "04 - Characters & Objects/Предметы и подарки.md",
+    "04 - Characters & Objects/Персонажи.md",
+    "03 - World & Story/Сюжетная основа.md",
+    "00 - GDD.md",
+    "03 - World & Story/Город и окружающие территории.md",
     "03 - World & Story/Усадьба Деда Мороза.md",
+    "03 - World & Story/Общий образ мира.md",
     "01 - Game Overview/Концепция игры.md",
     "02 - Gameplay/Игровой цикл.md",
-    "00 - GDD.md",
     "02 - Gameplay/Механика - Полёт на санях.md",
     "02 - Gameplay/Итоги игрового дня.md",
     "02 - Gameplay/Механика - Коллекционные предметы.md",
@@ -224,16 +238,14 @@
     "02 - Gameplay/Система веры в Деда Мороза.md",
     "02 - Gameplay/Механика - Подготовка подарков.md",
     "02 - Gameplay/Механика - Приём детей.md",
-    "промпт.md",
-    "Ideas & Notes",
-    "References",
-    "Production",
-    "Technical Design",
-    "Audio",
-    "Interface & Visuals",
-    "Characters & Objects",
+    "10 - Ideas & Notes",
+    "09 - References",
+    "08 - Production",
+    "07 - Technical Design",
+    "06 - Audio",
+    "05 - Interface & Visuals",
+    "04 - Characters & Objects",
     "03 - World & Story",
-    "02 - Gameplay",
-    "01 - Game Overview"
+    "02 - Gameplay"
   ]
 }
