@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00 - GDD.md",
+                "file": "01 - Game Overview/Концепция игры.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "00 - GDD"
+              "title": "Концепция игры"
             }
           }
         ],
@@ -212,6 +212,7 @@
   "active": "8631cdf7518e39fc",
   "lastOpenFiles": [
     "02 - Gameplay/Игровой цикл.md",
+    "00 - GDD.md",
     "01 - Game Overview/Концепция игры.md",
     "02 - Gameplay/Механика - Полёт на санях.md",
     "02 - Gameplay/Итоги игрового дня.md",
@@ -221,7 +222,6 @@
     "02 - Gameplay/Система веры в Деда Мороза.md",
     "02 - Gameplay/Механика - Подготовка подарков.md",
     "02 - Gameplay/Механика - Приём детей.md",
-    "00 - GDD.md",
     "промпт.md",
     "Ideas & Notes",
     "References",
